@@ -1,0 +1,13 @@
+interface:
+  display_name: AION AI 短劇製作導演
+  short_description: 原創短劇編劇、真人電影感分鏡、演員表演及逐鏡影片生成與導演品質驗收
+  default_prompt: 使用 $aion-ai-drama-director 製作這部原創短劇的劇本、分鏡與生成指令。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
